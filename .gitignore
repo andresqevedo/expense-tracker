@@ -24,3 +24,7 @@ build/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Spec Kit transient local state (workflow install lock, catalog cache)
+.specify/.workflow-install.lock
+.specify/workflows/.cache/
